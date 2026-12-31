@@ -1,1 +1,302 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiIKQklTQ1VJVCAmIE5PT0RMRVMgLSBFcGlzb2RlIDQgIk9wZXJhdGlvbiBTaGFkb3chIiAtIG9uZS1jbGljayBlcGlzb2RlIG1ha2VyLgoKV2hhdCB0aGlzIHNjcmlwdCBkb2VzLCBzdGFydCB0byBmaW5pc2gsIHdpdGggTk8gbWFudWFsIHN0ZXBzOgogIDEuIFVwbG9hZHMgdGhlIHR3byBjaGFyYWN0ZXIgcmVmZXJlbmNlIHNoZWV0cyAoQmlzY3VpdCArIE5vb2RsZXMpLgogIDIuIEZvciBlYWNoIG9mIHRoZSA3IHNjZW5lczogY3JlYXRlcyBhIHN0aWxsIHBpY3R1cmUgb2YgdGhlIHNjZW5lIHVzaW5nIHRoZQogICAgIHJlZmVyZW5jZSBzaGVldHMgKHNvIHRoZSBjaGFyYWN0ZXJzIGxvb2sgaWRlbnRpY2FsIGluIGV2ZXJ5IHNjZW5lKSwKICAgICB0aGVuIGFuaW1hdGVzIHRoYXQgcGljdHVyZSBpbnRvIGEgcmVhbCBtb3ZpbmcgdmlkZW8gY2xpcCB3aXRoIEtsaW5nIEFJCiAgICAgKG5hdGl2ZSB2b2ljZXMgKyBzb3VuZCksIHVzaW5nIHRoZSBFWEFDVCBkaWFsb2d1ZSBsaW5lcyBmcm9tIHRoZSBzY3JpcHQuCiAgMy4gRG93bmxvYWRzIGFsbCBjbGlwcywgam9pbnMgdGhlbSBpbnRvIG9uZSB2ZXJ0aWNhbCB2aWRlbywgYnVybnMgaW4gdGhlCiAgICAgRW5nbGlzaCBzdWJ0aXRsZXMsIGFuZCBzYXZlczogIEVwNF9PcGVyYXRpb25fU2hhZG93Lm1wNAoKQkVGT1JFIFlPVSBSVU4gKG9uZS10aW1lIHNldHVwLCB+MTAgbWludXRlcyk6CiAgYSkgSW5zdGFsbCBQeXRob24gMyBmcm9tIGh0dHBzOi8vd3d3LnB5dGhvbi5vcmcvZG93bmxvYWRzLwogICAgIChvbiBXaW5kb3dzLCB0aWNrICJBZGQgUHl0aG9uIHRvIFBBVEgiIGR1cmluZyBpbnN0YWxsKQogIGIpIEluc3RhbGwgRkZtcGVnOiAgV2luZG93czogaHR0cHM6Ly93d3cuZ3lhbi5kZXYvZmZtcGVnL2J1aWxkcy8gIChhZGQgdG8gUEFUSCkKICAgICAgICAgICAgICAgICAgICAgIE1hYzogICAgIGJyZXcgaW5zdGFsbCBmZm1wZWcKICBjKSBJbiBhIHRlcm1pbmFsIC8gY29tbWFuZCBwcm9tcHQsIGluIFRISVMgZm9sZGVyLCBydW46CiAgICAgICAgIHBpcCBpbnN0YWxsIGZhbC1jbGllbnQgcmVxdWVzdHMKICBkKSBDcmVhdGUgYSBmcmVlIGFjY291bnQgYXQgaHR0cHM6Ly9mYWwuYWkgIC0+ICBEYXNoYm9hcmQgLT4gQVBJIEtleXMgLT4KICAgICBjcmVhdGUgYSBrZXkuIEFkZCBhIGZldyBkb2xsYXJzIG9mIGNyZWRpdCAocGF5LWFzLXlvdS1nbywgbm8gc3Vic2NyaXB0aW9uKS4KICBlKSBQdXQgeW91ciBrZXkgb24gdGhlIEZBTF9LRVkgbGluZSBiZWxvdyAoYmV0d2VlbiB0aGUgcXVvdGVzKS4KICBmKSBLZWVwIGJpc2N1aXQtZnVyLXNoZWV0LndlYnAgYW5kIG5vb2RsZXMtZnVyLXNoZWV0LndlYnAgaW4gdGhpcyBzYW1lIGZvbGRlci4KClJVTiBJVDoKICAgICBweXRob24gbWFrZV9lcGlzb2RlNC5weQoKQ29zdDogcm91Z2hseSAkOS0xMiBwZXIgZnVsbCBydW4gYXQgZmFsLmFpIHByaWNlcyAoRGVjIDIwMjYpIC0gYWJvdXQgJDAuMzAgb2YKc3RpbGwgcGljdHVyZXMgKyBhYm91dCAkMC4xNCBwZXIgc2Vjb25kIG9mIEtsaW5nIHZpZGVvIHdpdGggc291bmQuCklmIHRoZSBzY3JpcHQgc3RvcHMgaGFsZndheSwganVzdCBydW4gaXQgYWdhaW46IGZpbmlzaGVkIHNjZW5lcyBhcmUga2VwdCBhbmQKTk9UIHJlLWdlbmVyYXRlZCwgc28geW91IG5ldmVyIHBheSB0d2ljZSBmb3IgdGhlIHNhbWUgc2NlbmUuCiIiIgoKaW1wb3J0IGJhc2U2NAppbXBvcnQgb3MKaW1wb3J0IHN1YnByb2Nlc3MKaW1wb3J0IHN5cwppbXBvcnQgdGltZQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQojIFlPVVIgQVBJIEtFWSAtIHBhc3RlIGl0IGJldHdlZW4gdGhlIHF1b3RlczoKRkFMX0tFWSA9ICIiCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KCkhFUkUgPSBvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkKV09SSyA9IG9zLnBhdGguam9pbihIRVJFLCAiYnVpbGQiKQpvcy5tYWtlZGlycyhXT1JLLCBleGlzdF9vaz1UcnVlKQoKIyBJZiB0aGUgY2hhcmFjdGVyIHNoZWV0cyBhcmUgc3RvcmVkIGFzIC5iNjQgdGV4dCBmaWxlcyAodGhlIEdpdEh1YiBjb3B5IGRvZXMKIyB0aGlzLCBiZWNhdXNlIEdpdEh1YiBzbmFwc2hvdHMgaGVyZSBjYXJyeSB0ZXh0IG9ubHkpLCBkZWNvZGUgdGhlbSBiYWNrIHRvCiMgdGhlIHJlYWwgLndlYnAgaW1hZ2VzIGJlZm9yZSBhbnl0aGluZyBlbHNlLiBUaGUgdGV4dCBtYXkgYmUgc3BsaXQgaW50bwojIG51bWJlcmVkIHBhcnRzICguYjY0LnBhcnQxLCAuYjY0LnBhcnQyLCAuLi4pIC0gam9pbiB0aG9zZSBmaXJzdC4KaW1wb3J0IGdsb2IgYXMgX2dsb2IKZm9yIF9zaGVldCBpbiAoImJpc2N1aXQtZnVyLXNoZWV0IiwgIm5vb2RsZXMtZnVyLXNoZWV0Iik6CiAgICBfd2VicCA9IG9zLnBhdGguam9pbihIRVJFLCBfc2hlZXQgKyAiLndlYnAiKQogICAgX2I2NCA9IF93ZWJwICsgIi5iNjQiCiAgICBpZiBub3Qgb3MucGF0aC5leGlzdHMoX3dlYnApOgogICAgICAgIGlmIG5vdCBvcy5wYXRoLmV4aXN0cyhfYjY0KToKICAgICAgICAgICAgX3BhcnRzID0gc29ydGVkKF9nbG9iLmdsb2IoX2I2NCArICIucGFydCoiKSkKICAgICAgICAgICAgaWYgX3BhcnRzOgogICAgICAgICAgICAgICAgd2l0aCBvcGVuKF9iNjQsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgX291dDoKICAgICAgICAgICAgICAgICAgICBmb3IgX3AgaW4gX3BhcnRzOgogICAgICAgICAgICAgICAgICAgICAgICB3aXRoIG9wZW4oX3AsICJyIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgX2Y6CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBfb3V0LndyaXRlKF9mLnJlYWQoKSkKICAgICAgICBpZiBvcy5wYXRoLmV4aXN0cyhfYjY0KToKICAgICAgICAgICAgd2l0aCBvcGVuKF9iNjQsICJyIiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgX2YsIG9wZW4oX3dlYnAsICJ3YiIpIGFzIF9vdXQ6CiAgICAgICAgICAgICAgICBfb3V0LndyaXRlKGJhc2U2NC5iNjRkZWNvZGUoX2YucmVhZCgpKSkKCmlmIEZBTF9LRVk6CiAgICBvcy5lbnZpcm9uWyJGQUxfS0VZIl0gPSBGQUxfS0VZCmlmIG5vdCBvcy5lbnZpcm9uLmdldCgiRkFMX0tFWSIpOgogICAgc3lzLmV4aXQoIlNUT1A6IHBhc3RlIHlvdXIgZmFsLmFpIEFQSSBrZXkgb24gdGhlIEZBTF9LRVkgbGluZSBhdCB0aGUgdG9wIG9mIHRoaXMgZmlsZSBmaXJzdC4iKQoKdHJ5OgogICAgaW1wb3J0IHJlcXVlc3RzCiAgICBpbXBvcnQgZmFsX2NsaWVudApleGNlcHQgSW1wb3J0RXJyb3I6CiAgICBzeXMuZXhpdCgiU1RPUDogcnVuIHRoaXMgZmlyc3Q6ICBwaXAgaW5zdGFsbCBmYWwtY2xpZW50IHJlcXVlc3RzIikKCmlmIHN1YnByb2Nlc3MuY2FsbChbImZmbXBlZyIsICItdmVyc2lvbiJdLCBzdGRvdXQ9c3VicHJvY2Vzcy5ERVZOVUxMLCBzdGRlcnI9c3VicHJvY2Vzcy5ERVZOVUxMKSAhPSAwOgogICAgc3lzLmV4aXQoIlNUT1A6IGZmbXBlZyBpcyBub3QgaW5zdGFsbGVkIG9yIG5vdCBvbiBQQVRILiBTZWUgdGhlIGluc3RydWN0aW9ucyBhdCB0aGUgdG9wIG9mIHRoaXMgZmlsZS4iKQoKIyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0KIyBUaGUgbG9vayAtIHVzZWQgaW4gZXZlcnkgcHJvbXB0IHNvIGFsbCBzY2VuZXMgbWF0Y2guClNUWUxFID0gKAogICAgIkhhbmRtYWRlIG5lZWRsZS1mZWx0ZWQgd29vbCBwdXBwZXRzIHdpdGggdGhpY2sgbmF0dXJhbCBmdXIsIHZpc2libGUgZnVyIHN0cmFuZHMgYW5kIHdoaXNrZXJzLCAiCiAgICAiaW1wZXJmZWN0IGhhbmRtYWRlIG1pbmlhdHVyZSBwbGF5Z3JvdW5kIHNldCwgd2FybSBuYXR1cmFsIHN1bmxpZ2h0LCBjaG9wcHkgc3RvcC1tb3Rpb24gc3RlcHBpbmcgIgogICAgIm1vdmVtZW50LCBwaG9uZS1maWxtZWQgd2FybXRoLiBORVZFUiBnbG9zc3kgQ0dJLCBuZXZlciBwbGFzdGljLCBuZXZlciBzbW9vdGggM0QgcmVuZGVyLiAiCiAgICAiVmVydGljYWwgOToxNi4gQ2hpbGQtc2FmZSBhbmQgZ2VudGxlLiBObyB0ZXh0LCBubyB3b3Jkcywgbm8gc3VidGl0bGVzLCBubyB3YXRlcm1hcmsgaW4gdGhlIHBpY3R1cmUuIgopCk5PT0RMRVMgPSAiTk9PRExFUzogdGlueSBwdWcgcHVwcHksIGh1Z2UgZmxvcHB5IGVhcnMsIGVub3Jtb3VzIHNwYXJrbGluZyBleWVzLCB0aW55IGJsdWUgc3VwZXJoZXJvIGNhcGUsIGh5cGVyIGFuZCBib3VuY3kiCkJJU0NVSVQgPSAiQklTQ1VJVDogZXh0cmVtZWx5IGNodWJieSByb3VuZCBvcmFuZ2UgdGFiYnkgY2F0LCB0aW55IHJlZCBib3cgdGllLCBzbGVlcHkgaGFsZi1jbG9zZWQgZXllcywgbGF6eSBhbmQgZGVhZHBhbiIKCiMgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCiMgVEhFIFNDUklQVCAtIEVwaXNvZGUgNCAiT3BlcmF0aW9uIFNoYWRvdyEiIChsb2NrZWQgLSBleGFjdCBkaWFsb2d1ZSBsaW5lcykKIyBFYWNoIHNjZW5lOiBzdGlsbCA9IHRoZSBwaWN0dXJlIHRvIGNyZWF0ZSwgdmlkZW8gPSB0aGUgbW90aW9uICsgc3Bva2VuIGxpbmVzLAojIGxpbmVzID0gdGhlIHN1YnRpdGxlcyAoc3BlYWtlciwgZXhhY3QgdGV4dCksIHNlY29uZHMgPSBjbGlwIGxlbmd0aC4KU0NFTkVTID0gWwogICAgewogICAgICAgICJuYW1lIjogIlMxX2hvb2siLAogICAgICAgICJzZWNvbmRzIjogMTAsCiAgICAgICAgInN0aWxsIjogZiJTdW5ueSBwbGF5Z3JvdW5kIHdpdGggYSBzbWFsbCBzbGlkZSBhbmQgc29mdCBtYXRzLiB7Tk9PRExFU30gZmlsbHMgdGhlIGZyYW1lIGluIGEgaHVnZSBjbG9zZS11cCwgd2hpc3Blci1zaG91dGluZyB3aXRoIGV4Y2l0ZW1lbnQuIE9uIHRoZSBzb2Z0IGdyb3VuZCBiZWhpbmQgaGltIGhpcyBzaGFkb3cgbG9va3MgSFVHRS4ge1NUWUxFfSIsCiAgICAgICAgInZpZGVvIjogKAogICAgICAgICAgICBmIntOT09ETEVTfSB3aGlzcGVyLXNob3V0cyBpbiBhIHNxdWVha3kgZmFzdCBleGNpdGVkIHB1cHB5IHZvaWNlOiAnT3BlcmF0aW9uIFNoYWRvdyBpcyBhIEdPIScgIgogICAgICAgICAgICAiSGUgdHVybnMgYXJvdW5kLCBzZWVzIGhpcyBodWdlIHNoYWRvdyBvbiB0aGUgZ3JvdW5kIGJlaGluZCBoaW0sIGdhc3BzIGFuZCBzcXVlYWtzOiAnSXQncyBGT0xMT1dJTkcgbWUhJyAiCiAgICAgICAgICAgIGYiQ3V0IHRvIHtCSVNDVUlUfSBuYXBwaW5nIGluIHRoZSBzaGFkZSB1bmRlciB0aGUgc2xpZGUgb24gYSBzb2Z0IG1hdDsgb25lIGV5ZSBvcGVucyBzbG93bHkgYW5kIGhlIHNheXMgaW4gYSBzbG93IGRlZXAgbGF6eSBkZWFkcGFuIHZvaWNlOiAiCiAgICAgICAgICAgICInSSBzaGFsbCBzdXBlcnZpc2UuLi4gZnJvbSB0aGlzIG5hcC4nIFJlYWwgc3RvcC1tb3Rpb24gcHVwcGV0IG1vdmVtZW50LCBtb3ZlbWVudCBldmVyeSAyIHNlY29uZHMsIHBsYXlmdWwgcG9wIHNvdW5kIGVmZmVjdHMsIGxpZ2h0IGNoZWVyZnVsIG9yaWdpbmFsIG11c2ljLiIKICAgICAgICApLAogICAgICAgICJsaW5lcyI6IFsoIk5PT0RMRVMiLCAiT3BlcmF0aW9uIFNoYWRvdyBpcyBhIEdPISIpLAogICAgICAgICAgICAgICAgICAoIk5PT0RMRVMiLCAiSXQncyBGT0xMT1dJTkcgbWUhIiksCiAgICAgICAgICAgICAgICAgICgiQklTQ1VJVCIsICJJIHNoYWxsIHN1cGVydmlzZS4uLiBmcm9tIHRoaXMgbmFwLiIpXSwKICAgIH0sCiAgICB7CiAgICAgICAgIm5hbWUiOiAiUzJfYnVpbGQxIiwKICAgICAgICAic2Vjb25kcyI6IDEwLAogICAgICAgICJzdGlsbCI6IGYiU3VubnkgcGxheWdyb3VuZCwgc29mdCBtYXRzLiB7Tk9PRExFU30gdGlwdG9laW5nIGF3YXkgdmVyeSBzbG93bHksIGxvb2tpbmcgYmFjayBvdmVyIGhpcyBzaG91bGRlcjsgaGlzIGJpZyBzaGFkb3cgb24gdGhlIGdyb3VuZCB0aXB0b2VzIGluIHRoZSBzYW1lIHBvc2UuIHtCSVNDVUlUfSBhc2xlZXAgdW5kZXIgdGhlIHNsaWRlIGluIHRoZSBiYWNrZ3JvdW5kLiB7U1RZTEV9IiwKICAgICAgICAidmlkZW8iOiAoCiAgICAgICAgICAgIGYie05PT0RMRVN9IHRpcHRvZXMgYXdheSB2ZXJ5IHNsb3dseTsgaGlzIHNoYWRvdyBvbiB0aGUgZ3JvdW5kIHRpcHRvZXMgdG9vLCBjb3B5aW5nIGhpbSBleGFjdGx5LiAiCiAgICAgICAgICAgICJIZSB0aXB0b2VzIGZhc3RlcjsgdGhlIHNoYWRvdyB0aXB0b2VzIGZhc3Rlci4gSGUgZnJlZXplczsgdGhlIHNoYWRvdyBmcmVlemVzLiBBIHNxdWVhay9wb3Agc291bmQgb24gZXZlcnkgc3RlcC4gIgogICAgICAgICAgICAiTm9vZGxlcyB3aGlzcGVycyBpbiBoaXMgc3F1ZWFreSBwdXBweSB2b2ljZTogJ1N0b3AgY29weWluZyBtZSEnIEJpc2N1aXQgc25vcmVzIHVuZGVyIHRoZSBzbGlkZS4gIgogICAgICAgICAgICAiUmVhbCBzdG9wLW1vdGlvbiBwdXBwZXQgbW92ZW1lbnQsIGZ1bm55IGNvbWljIHRpbWluZy4iCiAgICAgICAgKSwKICAgICAgICAibGluZXMiOiBbKCJOT09ETEVTIiwgIlN0b3AgY29weWluZyBtZSEiKV0sCiAgICB9LAogICAgewogICAgICAgICJuYW1lIjogIlMzX2J1aWxkMiIsCiAgICAgICAgInNlY29uZHMiOiAxMCwKICAgICAgICAic3RpbGwiOiBmIlN1bm55IHBsYXlncm91bmQsIHNvZnQgbWF0cy4ge05PT0RMRVN9IG1pZCB0aW55LWhvcCB0byB0aGUgbGVmdDsgaGlzIHNoYWRvdyBob3BzIHdpdGggaGltIG9uIHRoZSBncm91bmQuIHtCSVNDVUlUfSBhc2xlZXAgb24gaGlzIHNpZGUgbmVhcmJ5LCBoaXMgYmlnIHJvdW5kIGJlbGx5IGluIHRoZSBzdW5saWdodC4ge1NUWUxFfSIsCiAgICAgICAgInZpZGVvIjogKAogICAgICAgICAgICBmIntOT09ETEVTfSBkb2VzIGEgdGlueSBob3AgdG8gdGhlIGxlZnQsIGxhbmRpbmcgb24gYSBzb2Z0IG1hdCB3aXRoIGEgYm9pbmcgc291bmQ7IGhpcyBzaGFkb3cgaG9wcyBsZWZ0IHRvby4gIgogICAgICAgICAgICAiSGUgaG9wcyByaWdodDsgdGhlIHNoYWRvdyBob3BzIHJpZ2h0LiBUaGVuIE5vb2RsZXMgbG9va3Mgc3RyYWlnaHQgYXQgdGhlIGNhbWVyYSBhbmQgYXNrcyBpbiBoaXMgc3F1ZWFreSBleGNpdGVkIHZvaWNlOiAiCiAgICAgICAgICAgICInQ2FuIFlPVSBzZWUgbXkgc2hhZG93PyBQb2ludCB0byBpdCEnIEhlIHBhdXNlcywgd2FpdGluZy4gVGhlIHNoYWRvdyBpcyBub3cgc3RyZXRjaGVkIGFjcm9zcyBCaXNjdWl0J3MgYmlnIHJvdW5kIGJlbGx5ICIKICAgICAgICAgICAgZiJhcyBCaXNjdWl0IHJvbGxzIG92ZXIgaW4gaGlzIHNsZWVwLiB7QklTQ1VJVH0sIGV5ZXMgc3RpbGwgY2xvc2VkLCBzYXlzIGRlYWRwYW46ICdJdCBpcyBvbiB0aGUga2luZy4nICIKICAgICAgICAgICAgIlJlYWwgc3RvcC1tb3Rpb24gcHVwcGV0IG1vdmVtZW50LCBib2luZyBzb3VuZCBvbiBldmVyeSBob3AuIgogICAgICAgICksCiAgICAgICAgImxpbmVzIjogWygiTk9PRExFUyIsICJDYW4gWU9VIHNlZSBteSBzaGFkb3c/IFBvaW50IHRvIGl0ISIpLAogICAgICAgICAgICAgICAgICAoIkJJU0NVSVQiLCAiSXQgaXMgb24gdGhlIGtpbmcuIildLAogICAgfSwKICAgIHsKICAgICAgICAibmFtZSI6ICJTNF9hZGJyZWFrIiwKICAgICAgICAic2Vjb25kcyI6IDEwLAogICAgICAgICJzdGlsbCI6IGYiU3VubnkgcGxheWdyb3VuZC4ge05PT0RMRVN9IHByb3VkbHkgaG9sZGluZyB1cCBhIHBhaXIgb2YgdGlueSBicmlnaHQgdG95IHNvY2tzLiB7QklTQ1VJVH0gbHlpbmcgYmVzaWRlIGhpbSwgb25lIHBhdyByYWlzZWQgd2VhcmluZyBhIHRpbnkgc29jaywgZXllcyBoYWxmIGNsb3NlZC4gQ2hlZXJmdWwgYW5kIHNpbGx5LiB7U1RZTEV9IiwKICAgICAgICAidmlkZW8iOiAoCiAgICAgICAgICAgICJDaGVlcmZ1bCBqaW5nbGUuICIKICAgICAgICAgICAgZiJ7Tk9PRExFU30gaG9sZHMgdXAgdGlueSBicmlnaHQgc29ja3MgYW5kIGFubm91bmNlcyBpbiBoaXMgc3F1ZWFreSBleGNpdGVkIHZvaWNlOiAnU3F1ZWFreSBTaGFkb3cgU29ja3MhIEV2ZXJ5IHN0ZXAgZ29lcyBTUVVFQUshJyAiCiAgICAgICAgICAgICJIZSB0YWtlcyB0aHJlZSBzdGVwcyBhbmQgZXZlcnkgc3RlcCBzcXVlYWtzIGxvdWRseTsgaGlzIHNoYWRvdyBzdGVwcyB3aXRoIGhpbS4gIgogICAgICAgICAgICBmIntCSVNDVUlUfSwgd2l0aG91dCBtb3ZpbmcgaGlzIGJvZHksIGxpZnRzIG9uZSBwYXcgd2VhcmluZyBhIHNvY2sgYW5kIHNheXMgZGVhZHBhbjogJ1NxdWVhay4gU3VwZXJ2aXNlZC4nICIKICAgICAgICAgICAgIlJlYWwgc3RvcC1tb3Rpb24gcHVwcGV0IG1vdmVtZW50LCBwbGF5ZnVsIHNxdWVhayBzb3VuZCBlZmZlY3RzLiIKICAgICAgICApLAogICAgICAgICJsaW5lcyI6IFsoIk5PT0RMRVMiLCAiU3F1ZWFreSBTaGFkb3cgU29ja3MhIEV2ZXJ5IHN0ZXAgZ29lcyBTUVVFQUshIiksCiAgICAgICAgICAgICAgICAgICgiQklTQ1VJVCIsICJTcXVlYWsuIFN1cGVydmlzZWQuIiksCiAgICAgICAgICAgICAgICAgICgiIiwgIlNxdWVha3kgU2hhZG93IFNvY2tzIC0gYSBwcmV0ZW5kIHRveSEiKV0sCiAgICB9LAogICAgewogICAgICAgICJuYW1lIjogIlM1X3R3aXN0IiwKICAgICAgICAic2Vjb25kcyI6IDEwLAogICAgICAgICJzdGlsbCI6IGYiU3VubnkgcGxheWdyb3VuZCwgc29mdCBtYXRzLiB7Tk9PRExFU30gc3RhbmRpbmcgcHJvdWRseSB3aXRoIGhpcyBiaWcgZGFyayBzaGFkb3cgc3RyZXRjaGVkIG9uIHRoZSBncm91bmQgYmVzaWRlIGhpbS4gQSBzb2Z0IHdoaXRlIGNsb3VkIGlzIGRyaWZ0aW5nIHRvd2FyZCB0aGUgc3VuLiB7QklTQ1VJVH0gYXNsZWVwIGluIHRoZSBiYWNrZ3JvdW5kLiB7U1RZTEV9IiwKICAgICAgICAidmlkZW8iOiAoCiAgICAgICAgICAgICJBIHNvZnQgd2hpdGUgY2xvdWQgZHJpZnRzIGFjcm9zcyB0aGUgc3VuOyB0aGUgbGlnaHQgZGltcyBhbmQgTm9vZGxlcycgc2hhZG93IFZBTklTSEVTIGZyb20gdGhlIGdyb3VuZC4gIgogICAgICAgICAgICBmIntOT09ETEVTfSBsb29rcyBsZWZ0LCByaWdodCwgdW5kZXIgaGlzIHBhd3MsIHNwaW5uaW5nIGFyb3VuZCBzZWFyY2hpbmcsIGFuZCBzYXlzIHNhZGx5IGluIGEgcXVpZXQgc3F1ZWFreSB2b2ljZTogJ1NoYWRvdz8gV2hlcmUgZGlkIHlvdSBnbz8nICIKICAgICAgICAgICAgIkhlIHNpdHMgZG93biBzbWFsbCBhbmQgd29iYmx5LCBlYXJzIGRyb29waW5nLCBhbmQgd2hpc3BlcnM6ICdJLi4uIEkgbWlzcyBoaW0uJyAiCiAgICAgICAgICAgICJUaGVuIHRoZSBzdW4gcGVla3MgYmFjaywgdGhlIGxpZ2h0IGJyaWdodGVucyBhbmQgdGhlIHNoYWRvdyBSRVRVUk5TLiBOb29kbGVzIHNsb3dseSB3YXZlcyBvbmUgcGF3IC0gdGhlIHNoYWRvdyB3YXZlcyBiYWNrLiAiCiAgICAgICAgICAgICJOb29kbGVzIGdhc3BzLCBncmlucyBodWdlIGFuZCBzYXlzOiAnSGUncyBub3Qgc2NhcnkuLi4gaGUncyBNWSBmcmllbmQhIEhlIGNvcGllcyBteSBicmF2ZSEnICIKICAgICAgICAgICAgIkhlIHN0cmlrZXMgYSBicmF2ZSBsaXR0bGUgaGVybyBwb3NlLCBjaGVzdCBvdXQsIGNhcGUgZmx1dHRlcmluZzsgaGlzIHNoYWRvdyBkb2VzIGEgR0lBTlQgaGVybyBwb3NlLiAiCiAgICAgICAgICAgICJSZWFsIHN0b3AtbW90aW9uIHB1cHBldCBtb3ZlbWVudCB0aHJvdWdob3V0LCBnZW50bGUgZW1vdGlvbmFsIG11c2ljLiIKICAgICAgICApLAogICAgICAgICJsaW5lcyI6IFsoIk5PT0RMRVMiLCAiU2hhZG93PyBXaGVyZSBkaWQgeW91IGdvPyIpLAogICAgICAgICAgICAgICAgICAoIk5PT0RMRVMiLCAiSS4uLiBJIG1pc3MgaGltLiIpLAogICAgICAgICAgICAgICAgICAoIk5PT0RMRVMiLCAiSGUncyBub3Qgc2NhcnkuLi4gaGUncyBNWSBmcmllbmQhIEhlIGNvcGllcyBteSBicmF2ZSEiKV0sCiAgICB9LAogICAgewogICAgICAgICJuYW1lIjogIlM2X2VuZGluZyIsCiAgICAgICAgInNlY29uZHMiOiAxMCwKICAgICAgICAic3RpbGwiOiBmIlN1bm55IHBsYXlncm91bmQgd2l0aCBhIHNtYWxsIHNsaWRlIGFuZCBhIGxvdyBjbGltYmluZyBkb21lIHdpdGggdGhpY2sgc29mdCBtYXRzIGJlbG93LiB7Tk9PRExFU30gc3RhbmRpbmcgcHJvdWRseSBhdCB0aGUgdG9wIG9mIG9uZSBsb3cgc3RlcCwgaGlzIGJpZyBicmF2ZSBzaGFkb3cgYmVzaWRlIGhpbS4ge0JJU0NVSVR9IHdhdGNoaW5nIHdpdGggYm90aCBleWVzIG9wZW4sIHdhcm0gZXhwcmVzc2lvbi4ge1NUWUxFfSIsCiAgICAgICAgInZpZGVvIjogKAogICAgICAgICAgICBmIntOT09ETEVTfSwgc3RpbGwgYSBsaXR0bGUgd29iYmx5LCBjbGltYnMgT05FIGxvdyBzdGVwIG9mIHRoZSBjbGltYmluZyBkb21lICh0aGljayBzb2Z0IG1hdCBiZWxvdykgYW5kIHNsaWRlcyBkb3duIHRoZSBzbWFsbCBzbGlkZSAiCiAgICAgICAgICAgICJpbnRvIHRoZSBzb2Z0IG1hdCwgbGF1Z2hpbmcsIGhpcyBiaWcgYnJhdmUgc2hhZG93IGJlc2lkZSBoaW0gdGhlIHdob2xlIHdheS4gIgogICAgICAgICAgICBmIntCSVNDVUlUfSBvcGVucyBib3RoIGV5ZXMgYW5kIHNheXMgZGVhZHBhbiBidXQgd2FybTogJ0JyYXZlLi4uIGFuZCBzdGlsbCBhIG5hcC4nICIKICAgICAgICAgICAgIk5vb2RsZXMgdHVybnMgdG8gdGhlIGNhbWVyYSBhbmQgc2F5cyBwcm91ZGx5OiAnQmVpbmcgYnJhdmUgbWVhbnMgdHJ5aW5nLCBldmVuIHdoZW4geW91IGZlZWwgd29iYmx5IScgQm90aCBvZiB0aGVtIGxhdWdoIHRvZ2V0aGVyLiAiCiAgICAgICAgICAgICJSZWFsIHN0b3AtbW90aW9uIHB1cHBldCBtb3ZlbWVudCwgaGFwcHkgd2FybSBlbmRpbmcuIgogICAgICAgICksCiAgICAgICAgImxpbmVzIjogWygiQklTQ1VJVCIsICJCcmF2ZS4uLiBhbmQgc3RpbGwgYSBuYXAuIiksCiAgICAgICAgICAgICAgICAgICgiTk9PRExFUyIsICJCZWluZyBicmF2ZSBtZWFucyB0cnlpbmcsIGV2ZW4gd2hlbiB5b3UgZmVlbCB3b2JibHkhIildLAogICAgfSwKICAgIHsKICAgICAgICAibmFtZSI6ICJTN190ZWFzZXIiLAogICAgICAgICJzZWNvbmRzIjogNSwKICAgICAgICAic3RpbGwiOiBmIlBsYXlncm91bmQgZ3JvdW5kIGluIHdhcm0gc3VubGlnaHQuIEEgaHVnZSBLSVRFIHNoYWRvdyBzaGFwZWQgYSBsaXR0bGUgbGlrZSBhIGRyYWdvbiBpcyBzd29vcGluZyBhY3Jvc3MgdGhlIGdyb3VuZC4ge05PT0RMRVN9IGluIGEgaHVnZSBmYWNlIGNsb3NlLXVwLCBnYXNwaW5nIHdpdGggZXhjaXRlbWVudCwgc2FtZSBmcmFtaW5nIGFzIHRoZSBvcGVuaW5nIGhvb2suIHtTVFlMRX0iLAogICAgICAgICJ2aWRlbyI6ICgKICAgICAgICAgICAgIkEga2l0ZSBzaGFkb3cgc3dvb3BzIGFjcm9zcyB0aGUgZ3JvdW5kIGxpa2UgYSBkcmFnb24uICIKICAgICAgICAgICAgZiJ7Tk9PRExFU30nIGh1Z2UgZmFjZSBmaWxscyB0aGUgZnJhbWUsIGdhc3Bpbmcgd2l0aCBleGNpdGVtZW50LCBhbmQgaGUgc2hvdXRzIGluIGhpcyBzcXVlYWt5IHZvaWNlOiAnVG9tb3Jyb3cuLi4gT3BlcmF0aW9uIEtpdGUgaXMgYSBHTyEnICIKICAgICAgICAgICAgIlJlYWwgc3RvcC1tb3Rpb24gcHVwcGV0IG1vdmVtZW50LCBwbGF5ZnVsIGRyYW1hdGljIHdob29zaCBzb3VuZC4iCiAgICAgICAgKSwKICAgICAgICAibGluZXMiOiBbKCJOT09ETEVTIiwgIlRvbW9ycm93Li4uIE9wZXJhdGlvbiBLaXRlIGlzIGEgR08hIildLAogICAgfSwKXQoKSU1BR0VfTU9ERUwgPSAiZmFsLWFpL25hbm8tYmFuYW5hL2VkaXQiICAgICAgICAgICAgICAgICAgICAgICAjIHN0aWxsIHBpY3R1cmVzIGZyb20gcmVmZXJlbmNlIHNoZWV0cwpWSURFT19NT0RFTCA9ICJmYWwtYWkva2xpbmctdmlkZW8vdjIuNi9wcm8vaW1hZ2UtdG8tdmlkZW8iICAgICAjIEtsaW5nIDIuNiBQcm8sIG5hdGl2ZSBzb3VuZAoKCmRlZiBmYWxfY2FsbChtb2RlbCwgYXJndW1lbnRzKToKICAgICIiIkNhbGwgYSBmYWwgbW9kZWw7IGlmIG9wdGlvbmFsIGFyZ3VtZW50cyBhcmUgcmVqZWN0ZWQsIHJldHJ5IHdpdGggdGhlIGJhc2ljcyBvbmx5LiIiIgogICAgdHJ5OgogICAgICAgIHJldHVybiBmYWxfY2xpZW50LnN1YnNjcmliZShtb2RlbCwgYXJndW1lbnRzPWFyZ3VtZW50cywgd2l0aF9sb2dzPUZhbHNlKQogICAgZXhjZXB0IEV4Y2VwdGlvbiBhcyBlOgogICAgICAgIHByaW50KGYiICAgKHJldHJ5aW5nIHdpdGggYmFzaWMgc2V0dGluZ3MgYWZ0ZXI6IHtlfSkiKQogICAgICAgIGJhc2ljID0ge2s6IGFyZ3VtZW50c1trXSBmb3IgayBpbiAoInByb21wdCIsICJpbWFnZV91cmwiLCAiaW1hZ2VfdXJscyIpIGlmIGsgaW4gYXJndW1lbnRzfQogICAgICAgIHJldHVybiBmYWxfY2xpZW50LnN1YnNjcmliZShtb2RlbCwgYXJndW1lbnRzPWJhc2ljLCB3aXRoX2xvZ3M9RmFsc2UpCgoKZGVmIGRvd25sb2FkKHVybCwgcGF0aCk6CiAgICByID0gcmVxdWVzdHMuZ2V0KHVybCwgdGltZW91dD0zMDApCiAgICByLnJhaXNlX2Zvcl9zdGF0dXMoKQogICAgd2l0aCBvcGVuKHBhdGgsICJ3YiIpIGFzIGY6CiAgICAgICAgZi53cml0ZShyLmNvbnRlbnQpCgoKZGVmIHNydF90aW1lKHNlY29uZHMpOgogICAgbXMgPSBpbnQocm91bmQoc2Vjb25kcyAqIDEwMDApKQogICAgaCwgbXMgPSBkaXZtb2QobXMsIDM2MDAwMDApCiAgICBtLCBtcyA9IGRpdm1vZChtcywgNjAwMDApCiAgICBzLCBtcyA9IGRpdm1vZChtcywgMTAwMCkKICAgIHJldHVybiBmIntoOjAyZH06e206MDJkfTp7czowMmR9LHttczowM2R9IgoKCmRlZiBtYWluKCk6CiAgICBwcmludCgiVXBsb2FkaW5nIGNoYXJhY3RlciByZWZlcmVuY2Ugc2hlZXRzLi4uIikKICAgIGJpc2N1aXRfdXJsID0gZmFsX2NsaWVudC51cGxvYWRfZmlsZShvcy5wYXRoLmpvaW4oSEVSRSwgImJpc2N1aXQtZnVyLXNoZWV0LndlYnAiKSkKICAgIG5vb2RsZXNfdXJsID0gZmFsX2NsaWVudC51cGxvYWRfZmlsZShvcy5wYXRoLmpvaW4oSEVSRSwgIm5vb2RsZXMtZnVyLXNoZWV0LndlYnAiKSkKCiAgICBjbGlwX3BhdGhzID0gW10KICAgIHNydF9ibG9ja3MgPSBbXQogICAgY2xvY2sgPSAwLjAKCiAgICBmb3IgaSwgc2NlbmUgaW4gZW51bWVyYXRlKFNDRU5FUywgc3RhcnQ9MSk6CiAgICAgICAgY2xpcCA9IG9zLnBhdGguam9pbihXT1JLLCBmIntzY2VuZVsnbmFtZSddfS5tcDQiKQogICAgICAgIGlmIG9zLnBhdGguZXhpc3RzKGNsaXApIGFuZCBvcy5wYXRoLmdldHNpemUoY2xpcCkgPiAxMDAwMDoKICAgICAgICAgICAgcHJpbnQoZiJbe2l9LzddIHtzY2VuZVsnbmFtZSddfTogYWxyZWFkeSBtYWRlLCBrZWVwaW5nIGl0IChubyBjaGFyZ2UpLiIpCiAgICAgICAgZWxzZToKICAgICAgICAgICAgcHJpbnQoZiJbe2l9LzddIHtzY2VuZVsnbmFtZSddfTogY3JlYXRpbmcgdGhlIHNjZW5lIHBpY3R1cmUuLi4iKQogICAgICAgICAgICBzdGlsbCA9IGZhbF9jYWxsKElNQUdFX01PREVMLCB7CiAgICAgICAgICAgICAgICAicHJvbXB0Ijogc2NlbmVbInN0aWxsIl0sCiAgICAgICAgICAgICAgICAiaW1hZ2VfdXJscyI6IFtiaXNjdWl0X3VybCwgbm9vZGxlc191cmxdLAogICAgICAgICAgICB9KQogICAgICAgICAgICBzdGlsbF91cmwgPSBzdGlsbFsiaW1hZ2VzIl1bMF1bInVybCJdCiAgICAgICAgICAgIHByaW50KGYiW3tpfS83XSB7c2NlbmVbJ25hbWUnXX06IGFuaW1hdGluZyB3aXRoIEtsaW5nICh0aGlzIHRha2VzIGEgZmV3IG1pbnV0ZXMpLi4uIikKICAgICAgICAgICAgcmVzdWx0ID0gZmFsX2NhbGwoVklERU9fTU9ERUwsIHsKICAgICAgICAgICAgICAgICJwcm9tcHQiOiBzY2VuZVsidmlkZW8iXSwKICAgICAgICAgICAgICAgICJpbWFnZV91cmwiOiBzdGlsbF91cmwsCiAgICAgICAgICAgICAgICAiZHVyYXRpb24iOiBzdHIoc2NlbmVbInNlY29uZHMiXSksCiAgICAgICAgICAgICAgICAiYXNwZWN0X3JhdGlvIjogIjk6MTYiLAogICAgICAgICAgICAgICAgImdlbmVyYXRlX2F1ZGlvIjogVHJ1ZSwKICAgICAgICAgICAgfSkKICAgICAgICAgICAgZG93bmxvYWQocmVzdWx0WyJ2aWRlbyJdWyJ1cmwiXSwgY2xpcCkKICAgICAgICAgICAgcHJpbnQoZiJbe2l9LzddIHtzY2VuZVsnbmFtZSddfTogZG9uZS4iKQogICAgICAgIGNsaXBfcGF0aHMuYXBwZW5kKGNsaXApCgogICAgICAgICMgU3VidGl0bGUgdGltaW5nOiBzaGFyZSB0aGUgc2NlbmUncyBzZWNvbmRzIGJldHdlZW4gaXRzIGxpbmVzIGJ5IGxlbmd0aC4KICAgICAgICBsaW5lcyA9IHNjZW5lWyJsaW5lcyJdCiAgICAgICAgdG90YWxfY2hhcnMgPSBzdW0obWF4KGxlbih0ZXh0KSwgOCkgZm9yIF8sIHRleHQgaW4gbGluZXMpIG9yIDEKICAgICAgICB0ID0gY2xvY2sKICAgICAgICBmb3Igc3BlYWtlciwgdGV4dCBpbiBsaW5lczoKICAgICAgICAgICAgZHVyID0gc2NlbmVbInNlY29uZHMiXSAqIG1heChsZW4odGV4dCksIDgpIC8gdG90YWxfY2hhcnMKICAgICAgICAgICAgbGFiZWwgPSBmIntzcGVha2VyfToge3RleHR9IiBpZiBzcGVha2VyIGVsc2UgdGV4dAogICAgICAgICAgICBzcnRfYmxvY2tzLmFwcGVuZCgodCwgdCArIGR1ciwgbGFiZWwpKQogICAgICAgICAgICB0ICs9IGR1cgogICAgICAgIGNsb2NrICs9IHNjZW5lWyJzZWNvbmRzIl0KICAgICAgICB0aW1lLnNsZWVwKDIpCgogICAgIyBXcml0ZSB0aGUgc3VidGl0bGUgZmlsZS4KICAgIHNydF9wYXRoID0gb3MucGF0aC5qb2luKFdPUkssICJlcDRfc3VidGl0bGVzLnNydCIpCiAgICB3aXRoIG9wZW4oc3J0X3BhdGgsICJ3IiwgZW5jb2Rpbmc9InV0Zi04IikgYXMgZjoKICAgICAgICBmb3IgbiwgKHN0YXJ0LCBlbmQsIGxhYmVsKSBpbiBlbnVtZXJhdGUoc3J0X2Jsb2Nrcywgc3RhcnQ9MSk6CiAgICAgICAgICAgIGYud3JpdGUoZiJ7bn1cbntzcnRfdGltZShzdGFydCl9IC0tPiB7c3J0X3RpbWUoZW5kKX1cbntsYWJlbH1cblxuIikKCiAgICAjIEpvaW4gdGhlIGNsaXBzLgogICAgbGlzdF9wYXRoID0gb3MucGF0aC5qb2luKFdPUkssICJjbGlwcy50eHQiKQogICAgd2l0aCBvcGVuKGxpc3RfcGF0aCwgInciKSBhcyBmOgogICAgICAgIGZvciBwIGluIGNsaXBfcGF0aHM6CiAgICAgICAgICAgIGYud3JpdGUoZiJmaWxlICd7cH0nXG4iKQogICAgam9pbmVkID0gb3MucGF0aC5qb2luKFdPUkssICJqb2luZWQubXA0IikKICAgIHN1YnByb2Nlc3MucnVuKFsiZmZtcGVnIiwgIi15IiwgIi1mIiwgImNvbmNhdCIsICItc2FmZSIsICIwIiwgIi1pIiwgbGlzdF9wYXRoLAogICAgICAgICAgICAgICAgICAgICItYyIsICJjb3B5Iiwgam9pbmVkXSwgY2hlY2s9VHJ1ZSwKICAgICAgICAgICAgICAgICAgIHN0ZG91dD1zdWJwcm9jZXNzLkRFVk5VTEwsIHN0ZGVycj1zdWJwcm9jZXNzLkRFVk5VTEwpCgogICAgIyBCdXJuIGluIHRoZSBzdWJ0aXRsZXMgYW5kIGZpbmlzaC4KICAgIGZpbmFsID0gb3MucGF0aC5qb2luKEhFUkUsICJFcDRfT3BlcmF0aW9uX1NoYWRvdy5tcDQiKQogICAgc3R5bGUgPSAiRm9udFNpemU9MjIsUHJpbWFyeUNvbG91cj0mSEZGRkZGRixPdXRsaW5lQ29sb3VyPSZIODAwMDAwMDAsT3V0bGluZT0yLEFsaWdubWVudD0yLE1hcmdpblY9NjAiCiAgICBzdWJwcm9jZXNzLnJ1bihbImZmbXBlZyIsICIteSIsICItaSIsIGpvaW5lZCwKICAgICAgICAgICAgICAgICAgICAiLXZmIiwgZiJzdWJ0aXRsZXM9J3tzcnRfcGF0aH0nOmZvcmNlX3N0eWxlPSd7c3R5bGV9JyIsCiAgICAgICAgICAgICAgICAgICAgIi1jOmEiLCAiY29weSIsIGZpbmFsXSwgY2hlY2s9VHJ1ZSwKICAgICAgICAgICAgICAgICAgIHN0ZG91dD1zdWJwcm9jZXNzLkRFVk5VTEwsIHN0ZGVycj1zdWJwcm9jZXNzLkRFVk5VTEwpCgogICAgcHJpbnQoKQogICAgcHJpbnQoZiJGSU5JU0hFRCEgWW91ciBlcGlzb2RlIGlzIGhlcmU6ICB7ZmluYWx9IikKICAgIHByaW50KGYiVG90YWwgbGVuZ3RoOiBhYm91dCB7aW50KGNsb2NrKX0gc2Vjb25kcy4gU2VuZCB0aGlzIGZpbGUgYmFjayB0byBNdXNlIGZvciBjaGVja2luZyBhbmQgcHVibGlzaGluZy4iKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""
+BISCUIT & NOODLES - Episode 4 "Operation Shadow!" - one-click episode maker.
+
+What this script does, start to finish, with NO manual steps:
+  1. Uploads the two character reference sheets (Biscuit + Noodles).
+  2. For each of the 7 scenes: creates a still picture of the scene using the
+     reference sheets (so the characters look identical in every scene),
+     then animates that picture into a real moving video clip with Kling AI
+     (native voices + sound), using the EXACT dialogue lines from the script.
+  3. Downloads all clips, joins them into one vertical video, burns in the
+     English subtitles, and saves:  Ep4_Operation_Shadow.mp4
+
+BEFORE YOU RUN (one-time setup, ~10 minutes):
+  a) Install Python 3 from https://www.python.org/downloads/
+     (on Windows, tick "Add Python to PATH" during install)
+  b) Install FFmpeg:  Windows: https://www.gyan.dev/ffmpeg/builds/  (add to PATH)
+                      Mac:     brew install ffmpeg
+  c) In a terminal / command prompt, in THIS folder, run:
+         pip install fal-client requests
+  d) Create a free account at https://fal.ai  ->  Dashboard -> API Keys ->
+     create a key. Add a few dollars of credit (pay-as-you-go, no subscription).
+  e) Put your key on the FAL_KEY line below (between the quotes).
+  f) Keep biscuit-fur-sheet.webp and noodles-fur-sheet.webp in this same folder.
+
+RUN IT:
+     python make_episode4.py
+
+Cost: roughly $9-12 per full run at fal.ai prices (Dec 2026) - about $0.30 of
+still pictures + about $0.14 per second of Kling video with sound.
+If the script stops halfway, just run it again: finished scenes are kept and
+NOT re-generated, so you never pay twice for the same scene.
+"""
+
+import base64
+import os
+import subprocess
+import sys
+import time
+
+# --------------------------------------------------------------------------
+# YOUR API KEY - paste it between the quotes:
+FAL_KEY = ""
+# --------------------------------------------------------------------------
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+WORK = os.path.join(HERE, "build")
+os.makedirs(WORK, exist_ok=True)
+
+# If the character sheets are stored as .b64 text files (the GitHub copy does
+# this, because GitHub snapshots here carry text only), decode them back to
+# the real .webp images before anything else. The text may be split into
+# numbered parts (.b64.part1, .b64.part2, ...) - join those first.
+import glob as _glob
+for _sheet in ("biscuit-fur-sheet", "noodles-fur-sheet"):
+    _webp = os.path.join(HERE, _sheet + ".webp")
+    _b64 = _webp + ".b64"
+    if not os.path.exists(_webp):
+        if not os.path.exists(_b64):
+            _parts = sorted(_glob.glob(_b64 + ".part*"))
+            if _parts:
+                with open(_b64, "w", encoding="utf-8") as _out:
+                    for _p in _parts:
+                        with open(_p, "r", encoding="utf-8") as _f:
+                            _out.write(_f.read())
+        if os.path.exists(_b64):
+            with open(_b64, "r", encoding="utf-8") as _f, open(_webp, "wb") as _out:
+                _out.write(base64.b64decode(_f.read()))
+
+if FAL_KEY:
+    os.environ["FAL_KEY"] = FAL_KEY
+if not os.environ.get("FAL_KEY"):
+    sys.exit("STOP: paste your fal.ai API key on the FAL_KEY line at the top of this file first.")
+
+try:
+    import requests
+    import fal_client
+except ImportError:
+    sys.exit("STOP: run this first:  pip install fal-client requests")
+
+if subprocess.call(["ffmpeg", "-version"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL) != 0:
+    sys.exit("STOP: ffmpeg is not installed or not on PATH. See the instructions at the top of this file.")
+
+# ---------------------------------------------------------------------------
+# The look - used in every prompt so all scenes match.
+STYLE = (
+    "Handmade needle-felted wool puppets with thick natural fur, visible fur strands and whiskers, "
+    "imperfect handmade miniature playground set, warm natural sunlight, choppy stop-motion stepping "
+    "movement, phone-filmed warmth. NEVER glossy CGI, never plastic, never smooth 3D render. "
+    "Vertical 9:16. Child-safe and gentle. No text, no words, no subtitles, no watermark in the picture."
+)
+NOODLES = "NOODLES: tiny pug puppy, huge floppy ears, enormous sparkling eyes, tiny blue superhero cape, hyper and bouncy"
+BISCUIT = "BISCUIT: extremely chubby round orange tabby cat, tiny red bow tie, sleepy half-closed eyes, lazy and deadpan"
+
+# ---------------------------------------------------------------------------
+# THE SCRIPT - Episode 4 "Operation Shadow!" (locked - exact dialogue lines)
+# Each scene: still = the picture to create, video = the motion + spoken lines,
+# lines = the subtitles (speaker, exact text), seconds = clip length.
+SCENES = [
+    {
+        "name": "S1_hook",
+        "seconds": 10,
+        "still": f"Sunny playground with a small slide and soft mats. {NOODLES} fills the frame in a huge close-up, whisper-shouting with excitement. On the soft ground behind him his shadow looks HUGE. {STYLE}",
+        "video": (
+            f"{NOODLES} whisper-shouts in a squeaky fast excited puppy voice: 'Operation Shadow is a GO!' "
+            "He turns around, sees his huge shadow on the ground behind him, gasps and squeaks: 'It's FOLLOWING me!' "
+            f"Cut to {BISCUIT} napping in the shade under the slide on a soft mat; one eye opens slowly and he says in a slow deep lazy deadpan voice: "
+            "'I shall supervise... from this nap.' Real stop-motion puppet movement, movement every 2 seconds, playful pop sound effects, light cheerful original music."
+        ),
+        "lines": [("NOODLES", "Operation Shadow is a GO!"),
+                  ("NOODLES", "It's FOLLOWING me!"),
+                  ("BISCUIT", "I shall supervise... from this nap.")],
+    },
+    {
+        "name": "S2_build1",
+        "seconds": 10,
+        "still": f"Sunny playground, soft mats. {NOODLES} tiptoeing away very slowly, looking back over his shoulder; his big shadow on the ground tiptoes in the same pose. {BISCUIT} asleep under the slide in the background. {STYLE}",
+        "video": (
+            f"{NOODLES} tiptoes away very slowly; his shadow on the ground tiptoes too, copying him exactly. "
+            "He tiptoes faster; the shadow tiptoes faster. He freezes; the shadow freezes. A squeak/pop sound on every step. "
+            "Noodles whispers in his squeaky puppy voice: 'Stop copying me!' Biscuit snores under the slide. "
+            "Real stop-motion puppet movement, funny comic timing."
+        ),
+        "lines": [("NOODLES", "Stop copying me!")],
+    },
+    {
+        "name": "S3_build2",
+        "seconds": 10,
+        "still": f"Sunny playground, soft mats. {NOODLES} mid tiny-hop to the left; his shadow hops with him on the ground. {BISCUIT} asleep on his side nearby, his big round belly in the sunlight. {STYLE}",
+        "video": (
+            f"{NOODLES} does a tiny hop to the left, landing on a soft mat with a boing sound; his shadow hops left too. "
+            "He hops right; the shadow hops right. Then Noodles looks straight at the camera and asks in his squeaky excited voice: "
+            "'Can YOU see my shadow? Point to it!' He pauses, waiting. The shadow is now stretched across Biscuit's big round belly "
+            f"as Biscuit rolls over in his sleep. {BISCUIT}, eyes still closed, says deadpan: 'It is on the king.' "
+            "Real stop-motion puppet movement, boing sound on every hop."
+        ),
+        "lines": [("NOODLES", "Can YOU see my shadow? Point to it!"),
+                  ("BISCUIT", "It is on the king.")],
+    },
+    {
+        "name": "S4_adbreak",
+        "seconds": 10,
+        "still": f"Sunny playground. {NOODLES} proudly holding up a pair of tiny bright toy socks. {BISCUIT} lying beside him, one paw raised wearing a tiny sock, eyes half closed. Cheerful and silly. {STYLE}",
+        "video": (
+            "Cheerful jingle. "
+            f"{NOODLES} holds up tiny bright socks and announces in his squeaky excited voice: 'Squeaky Shadow Socks! Every step goes SQUEAK!' "
+            "He takes three steps and every step squeaks loudly; his shadow steps with him. "
+            f"{BISCUIT}, without moving his body, lifts one paw wearing a sock and says deadpan: 'Squeak. Supervised.' "
+            "Real stop-motion puppet movement, playful squeak sound effects."
+        ),
+        "lines": [("NOODLES", "Squeaky Shadow Socks! Every step goes SQUEAK!"),
+                  ("BISCUIT", "Squeak. Supervised."),
+                  ("", "Squeaky Shadow Socks - a pretend toy!")],
+    },
+    {
+        "name": "S5_twist",
+        "seconds": 10,
+        "still": f"Sunny playground, soft mats. {NOODLES} standing proudly with his big dark shadow stretched on the ground beside him. A soft white cloud is drifting toward the sun. {BISCUIT} asleep in the background. {STYLE}",
+        "video": (
+            "A soft white cloud drifts across the sun; the light dims and Noodles' shadow VANISHES from the ground. "
+            f"{NOODLES} looks left, right, under his paws, spinning around searching, and says sadly in a quiet squeaky voice: 'Shadow? Where did you go?' "
+            "He sits down small and wobbly, ears drooping, and whispers: 'I... I miss him.' "
+            "Then the sun peeks back, the light brightens and the shadow RETURNS. Noodles slowly waves one paw - the shadow waves back. "
+            "Noodles gasps, grins huge and says: 'He's not scary... he's MY friend! He copies my brave!' "
+            "He strikes a brave little hero pose, chest out, cape fluttering; his shadow does a GIANT hero pose. "
+            "Real stop-motion puppet movement throughout, gentle emotional music."
+        ),
+        "lines": [("NOODLES", "Shadow? Where did you go?"),
+                  ("NOODLES", "I... I miss him."),
+                  ("NOODLES", "He's not scary... he's MY friend! He copies my brave!")],
+    },
+    {
+        "name": "S6_ending",
+        "seconds": 10,
+        "still": f"Sunny playground with a small slide and a low climbing dome with thick soft mats below. {NOODLES} standing proudly at the top of one low step, his big brave shadow beside him. {BISCUIT} watching with both eyes open, warm expression. {STYLE}",
+        "video": (
+            f"{NOODLES}, still a little wobbly, climbs ONE low step of the climbing dome (thick soft mat below) and slides down the small slide "
+            "into the soft mat, laughing, his big brave shadow beside him the whole way. "
+            f"{BISCUIT} opens both eyes and says deadpan but warm: 'Brave... and still a nap.' "
+            "Noodles turns to the camera and says proudly: 'Being brave means trying, even when you feel wobbly!' Both of them laugh together. "
+            "Real stop-motion puppet movement, happy warm ending."
+        ),
+        "lines": [("BISCUIT", "Brave... and still a nap."),
+                  ("NOODLES", "Being brave means trying, even when you feel wobbly!")],
+    },
+    {
+        "name": "S7_teaser",
+        "seconds": 5,
+        "still": f"Playground ground in warm sunlight. A huge KITE shadow shaped a little like a dragon is swooping across the ground. {NOODLES} in a huge face close-up, gasping with excitement, same framing as the opening hook. {STYLE}",
+        "video": (
+            "A kite shadow swoops across the ground like a dragon. "
+            f"{NOODLES}' huge face fills the frame, gasping with excitement, and he shouts in his squeaky voice: 'Tomorrow... Operation Kite is a GO!' "
+            "Real stop-motion puppet movement, playful dramatic whoosh sound."
+        ),
+        "lines": [("NOODLES", "Tomorrow... Operation Kite is a GO!")],
+    },
+]
+
+IMAGE_MODEL = "fal-ai/nano-banana/edit"                       # still pictures from reference sheets
+VIDEO_MODEL = "fal-ai/kling-video/v2.6/pro/image-to-video"     # Kling 2.6 Pro, native sound
+
+
+def fal_call(model, arguments):
+    """Call a fal model; if optional arguments are rejected, retry with the basics only."""
+    try:
+        return fal_client.subscribe(model, arguments=arguments, with_logs=False)
+    except Exception as e:
+        print(f"   (retrying with basic settings after: {e})")
+        basic = {k: arguments[k] for k in ("prompt", "image_url", "image_urls") if k in arguments}
+        return fal_client.subscribe(model, arguments=basic, with_logs=False)
+
+
+def download(url, path):
+    r = requests.get(url, timeout=300)
+    r.raise_for_status()
+    with open(path, "wb") as f:
+        f.write(r.content)
+
+
+def srt_time(seconds):
+    ms = int(round(seconds * 1000))
+    h, ms = divmod(ms, 3600000)
+    m, ms = divmod(ms, 60000)
+    s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def main():
+    print("Uploading character reference sheets...")
+    biscuit_url = fal_client.upload_file(os.path.join(HERE, "biscuit-fur-sheet.webp"))
+    noodles_url = fal_client.upload_file(os.path.join(HERE, "noodles-fur-sheet.webp"))
+
+    clip_paths = []
+    srt_blocks = []
+    clock = 0.0
+
+    for i, scene in enumerate(SCENES, start=1):
+        clip = os.path.join(WORK, f"{scene['name']}.mp4")
+        if os.path.exists(clip) and os.path.getsize(clip) > 10000:
+            print(f"[{i}/7] {scene['name']}: already made, keeping it (no charge).")
+        else:
+            print(f"[{i}/7] {scene['name']}: creating the scene picture...")
+            still = fal_call(IMAGE_MODEL, {
+                "prompt": scene["still"],
+                "image_urls": [biscuit_url, noodles_url],
+            })
+            still_url = still["images"][0]["url"]
+            print(f"[{i}/7] {scene['name']}: animating with Kling (this takes a few minutes)...")
+            result = fal_call(VIDEO_MODEL, {
+                "prompt": scene["video"],
+                "image_url": still_url,
+                "duration": str(scene["seconds"]),
+                "aspect_ratio": "9:16",
+                "generate_audio": True,
+            })
+            download(result["video"]["url"], clip)
+            print(f"[{i}/7] {scene['name']}: done.")
+        clip_paths.append(clip)
+
+        # Subtitle timing: share the scene's seconds between its lines by length.
+        lines = scene["lines"]
+        total_chars = sum(max(len(text), 8) for _, text in lines) or 1
+        t = clock
+        for speaker, text in lines:
+            dur = scene["seconds"] * max(len(text), 8) / total_chars
+            label = f"{speaker}: {text}" if speaker else text
+            srt_blocks.append((t, t + dur, label))
+            t += dur
+        clock += scene["seconds"]
+        time.sleep(2)
+
+    # Write the subtitle file.
+    srt_path = os.path.join(WORK, "ep4_subtitles.srt")
+    with open(srt_path, "w", encoding="utf-8") as f:
+        for n, (start, end, label) in enumerate(srt_blocks, start=1):
+            f.write(f"{n}\n{srt_time(start)} --> {srt_time(end)}\n{label}\n\n")
+
+    # Join the clips.
+    list_path = os.path.join(WORK, "clips.txt")
+    with open(list_path, "w") as f:
+        for p in clip_paths:
+            f.write(f"file '{p}'\n")
+    joined = os.path.join(WORK, "joined.mp4")
+    subprocess.run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", list_path,
+                    "-c", "copy", joined], check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+    # Burn in the subtitles and finish.
+    final = os.path.join(HERE, "Ep4_Operation_Shadow.mp4")
+    style = "FontSize=22,PrimaryColour=&HFFFFFF,OutlineColour=&H80000000,Outline=2,Alignment=2,MarginV=60"
+    subprocess.run(["ffmpeg", "-y", "-i", joined,
+                    "-vf", f"subtitles='{srt_path}':force_style='{style}'",
+                    "-c:a", "copy", final], check=True,
+                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+    print()
+    print(f"FINISHED! Your episode is here:  {final}")
+    print(f"Total length: about {int(clock)} seconds. Send this file back to Muse for checking and publishing.")
+
+
+if __name__ == "__main__":
+    main()
