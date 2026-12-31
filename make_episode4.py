@@ -87,9 +87,11 @@ STYLE = (
     "Handmade needle-felted wool puppets with thick natural fur, visible fur strands and whiskers, "
     "imperfect handmade miniature playground set, warm natural sunlight, choppy stop-motion stepping "
     "movement, phone-filmed warmth. NEVER glossy CGI, never plastic, never smooth 3D render. "
-    "Vertical 9:16. Child-safe and gentle. No text, no words, no subtitles, no watermark in the picture."
+    "Vertical 9:16. Child-safe and gentle. No text, no words, no subtitles, no watermark in the picture. "
+    "ONE single full-frame scene showing ONE moment in time - never a collage, never split-screen, "
+    "never multiple panels, never a storyboard grid, never a character sheet layout."
 )
-NOODLES = "NOODLES: tiny pug puppy, huge floppy ears, enormous sparkling eyes, tiny blue superhero cape, hyper and bouncy"
+NOODLES = "NOODLES: tiny pug puppy, huge floppy ears, enormous sparkling eyes WIDE OPEN, bright, excited and happy, tiny blue superhero cape, hyper and bouncy"
 BISCUIT = "BISCUIT: extremely chubby round orange tabby cat, tiny red bow tie, sleepy half-closed eyes, lazy and deadpan"
 
 # ---------------------------------------------------------------------------
@@ -243,6 +245,7 @@ def main():
             still = fal_call(IMAGE_MODEL, {
                 "prompt": scene["still"],
                 "image_urls": [biscuit_url, noodles_url],
+                "aspect_ratio": "9:16",
             })
             still_url = still["images"][0]["url"]
             print(f"[{i}/7] {scene['name']}: animating with Kling (this takes a few minutes)...")
