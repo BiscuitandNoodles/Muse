@@ -266,7 +266,7 @@ def main():
         t = clock
         for speaker, text in lines:
             dur = scene["seconds"] * max(len(text), 8) / total_chars
-            label = f"{speaker}: {text}" if speaker else text
+            label = text  # subtitles show ONLY the spoken words - no character names (user rule, Dec 31)
             srt_blocks.append((t, t + dur, label))
             t += dur
         clock += scene["seconds"]
@@ -290,7 +290,7 @@ def main():
 
     # Burn in the subtitles and finish.
     final = os.path.join(HERE, "Ep4_Operation_Shadow.mp4")
-    style = "FontSize=22,PrimaryColour=&HFFFFFF,OutlineColour=&H80000000,Outline=2,Alignment=2,MarginV=60"
+    style = "FontSize=13,PrimaryColour=&HFFFFFF,OutlineColour=&H80000000,Outline=1.5,Alignment=2,MarginV=36"
     subprocess.run(["ffmpeg", "-y", "-i", joined,
                     "-vf", f"subtitles='{srt_path}':force_style='{style}'",
                     "-c:a", "copy", final], check=True,
