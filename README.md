@@ -1,1 +1,38 @@
-IyBCaXNjdWl0ICYgTm9vZGxlcyDigJQgRXBpc29kZSA0ICJPcGVyYXRpb24gU2hhZG93ISIgKGF1dG8tbWFrZXIpCgpUaGlzIHJlcG9zaXRvcnkgYnVpbGRzIHRoZSBmdWxsIEVwaXNvZGUgNCBjYXJ0b29uIGJ5IGl0c2VsZiBvbiBHaXRIdWIncwpzZXJ2ZXJzLiBObyBsYXB0b3Agd29yaywgbm8gZWRpdGluZzogb25lIGJ1dHRvbiBydW5zIGV2ZXJ5dGhpbmcg4oCUIHNjZW5lCnBpY3R1cmVzIGZyb20gdGhlIGNoYXJhY3RlciBzaGVldHMsIEtsaW5nIEFJIGFuaW1hdGlvbiB3aXRoIHZvaWNlcywKc3VidGl0bGVzLCBzdGl0Y2hpbmcg4oCUIGFuZCB0aGUgZmluaXNoZWQgTVA0IGNvbWVzIGJhY2sgYXMgYSBkb3dubG9hZC4KCiMjIE9uZS10aW1lIHNldHVwICgyIG1pbnV0ZXMpCgoxLiBDcmVhdGUgYSBmcmVlIGFjY291bnQgYXQgW2ZhbC5haV0oaHR0cHM6Ly9mYWwuYWkpLCBhZGQgYSBmZXcgZG9sbGFycyBvZgogICBjcmVkaXQgKHBheS1hcy15b3UtZ28pLCBhbmQgY3JlYXRlIGFuIEFQSSBrZXkKICAgKERhc2hib2FyZCDihpIgQVBJIEtleXMpLgoyLiBJbiB0aGlzIEdpdEh1YiByZXBvOiAqKlNldHRpbmdzIOKGkiBTZWNyZXRzIGFuZCB2YXJpYWJsZXMg4oaSIEFjdGlvbnMg4oaSCiAgIE5ldyByZXBvc2l0b3J5IHNlY3JldCoqCiAgIC0gTmFtZTogYEZBTF9LRVlgCiAgIC0gVmFsdWU6IHlvdXIgZmFsLmFpIEFQSSBrZXkKMy4gVGhhdCdzIGl0LiBUaGUga2V5IHN0YXlzIGhpZGRlbiBpbnNpZGUgR2l0SHViOyBpdCBpcyBuZXZlciBpbiB0aGUgY29kZS4KCiMjIE1ha2UgdGhlIGVwaXNvZGUKCjEuIEdvIHRvIHRoZSAqKkFjdGlvbnMqKiB0YWIg4oaSICoqTWFrZSBFcGlzb2RlIDQqKiDihpIgKipSdW4gd29ya2Zsb3cqKi4KMi4gV2FpdCBmb3IgdGhlIHJ1biB0byBmaW5pc2ggKHJvdWdobHkgMzDigJM2MCBtaW51dGVzIOKAlCA3IHNjZW5lcykuCjMuIE9wZW4gdGhlIGZpbmlzaGVkIHJ1biBhbmQgZG93bmxvYWQgdGhlICoqRXA0X09wZXJhdGlvbl9TaGFkb3cqKiBhcnRpZmFjdC4KNC4gU2VuZCB0aGUgTVA0IHRvIE11c2UgZm9yIGNoZWNraW5nIGFuZCBwdWJsaXNoaW5nLgoKQ29zdDogYWJvdXQgJDnigJMxMiBwZXIgcnVuIGF0IGZhbC5haSBwcmljZXMgKERlYyAyMDI2KS4gUmUtcnVubmluZyBpcyBzYWZlOgpmaW5pc2hlZCBzY2VuZXMgYXJlIGtlcHQsIHNvIGEgc2Vjb25kIHJ1biBvbmx5IHBheXMgZm9yIHdoYXQncyBtaXNzaW5nLgoKIyMgRmlsZXMKCi0gYG1ha2VfZXBpc29kZTQucHlgIOKAlCB0aGUgd2hvbGUgcGlwZWxpbmUsIHdpdGggdGhlIGxvY2tlZCBFcGlzb2RlIDQgc2NyaXB0CiAgKGV4YWN0IGRpYWxvZ3VlIGxpbmVzKSBpbnNpZGUuCi0gYGJpc2N1aXQtZnVyLXNoZWV0LndlYnAuYjY0LnBhcnQxLi40YCwgYG5vb2RsZXMtZnVyLXNoZWV0LndlYnAuYjY0LnBhcnQxLi40YAogIOKAlCB0aGUgY2Fub25pY2FsIGNoYXJhY3RlciByZWZlcmVuY2Ugc2hlZXRzLCBzdG9yZWQgYXMgdGV4dCAoYmFzZTY0LCBzcGxpdAogIGludG8gcGFydHMpIHNvIHRoZXkgdHJhdmVsIHdpdGggdGhlIGNvZGU7IHRoZSBzY3JpcHQgam9pbnMgYW5kIGRlY29kZXMgdGhlbQogIGJhY2sgaW50byB0aGUgcmVhbCBpbWFnZXMgYXV0b21hdGljYWxseSB3aGVuIGl0IHJ1bnMuIE5ldmVyIHJlcGxhY2UgdGhlc2U7CiAgdGhleSBrZWVwIEJpc2N1aXQgYW5kIE5vb2RsZXMgaWRlbnRpY2FsIGluIGV2ZXJ5IHNjZW5lIGFuZCBldmVyeSBlcGlzb2RlLgotIGAuZ2l0aHViL3dvcmtmbG93cy9tYWtlLWVwaXNvZGU0LnltbGAg4oCUIHRoZSBvbmUtYnV0dG9uIHJ1bm5lci4K
+# Biscuit & Noodles — Episode 4 "Operation Shadow!" (auto-maker)
+
+This repository builds the full Episode 4 cartoon by itself on GitHub's
+servers. No laptop work, no editing: one button runs everything — scene
+pictures from the character sheets, Kling AI animation with voices,
+subtitles, stitching — and the finished MP4 comes back as a download.
+
+## One-time setup (2 minutes)
+
+1. Create a free account at [fal.ai](https://fal.ai), add a few dollars of
+   credit (pay-as-you-go), and create an API key
+   (Dashboard → API Keys).
+2. In this GitHub repo: **Settings → Secrets and variables → Actions →
+   New repository secret**
+   - Name: `FAL_KEY`
+   - Value: your fal.ai API key
+3. That's it. The key stays hidden inside GitHub; it is never in the code.
+
+## Make the episode
+
+1. Go to the **Actions** tab → **Make Episode 4** → **Run workflow**.
+2. Wait for the run to finish (roughly 30–60 minutes — 7 scenes).
+3. Open the finished run and download the **Ep4_Operation_Shadow** artifact.
+4. Send the MP4 to Muse for checking and publishing.
+
+Cost: about $9–12 per run at fal.ai prices (Dec 2026). Re-running is safe:
+finished scenes are kept, so a second run only pays for what's missing.
+
+## Files
+
+- `make_episode4.py` — the whole pipeline, with the locked Episode 4 script
+  (exact dialogue lines) inside.
+- `biscuit-fur-sheet.webp.b64.part1..4`, `noodles-fur-sheet.webp.b64.part1..4`
+  — the canonical character reference sheets, stored as text (base64, split
+  into parts) so they travel with the code; the script joins and decodes them
+  back into the real images automatically when it runs. Never replace these;
+  they keep Biscuit and Noodles identical in every scene and every episode.
+- `.github/workflows/make-episode4.yml` — the one-button runner.
