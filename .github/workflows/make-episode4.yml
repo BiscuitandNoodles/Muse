@@ -20,7 +20,7 @@ jobs:
           ffmpeg -version | head -1
       - name: Generate the episode (all scenes, subtitles, stitching)
         env:
-          FAL_KEY: ${{ secrets.FAL_KEY }}
+          FAL_KEY: ${{ secrets.BiscuitAndNoodles }}
         run: python make_episode4.py
       - name: Save the finished video
         uses: actions/upload-artifact@v4
