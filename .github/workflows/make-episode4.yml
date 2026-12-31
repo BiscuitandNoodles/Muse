@@ -17,6 +17,8 @@ jobs:
       - name: Install tools
         run: |
           pip install fal-client requests
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
           ffmpeg -version | head -1
       - name: Generate the episode (all scenes, subtitles, stitching)
         env:
